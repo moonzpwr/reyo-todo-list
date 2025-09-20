@@ -1,6 +1,6 @@
 import { Button, ListGroup } from 'react-bootstrap';
-import type { Todo } from '../App';
 import { format } from 'date-fns';
+import type { Todo } from '../hooks/useLocalStorage';
 
 interface Props {
 	todo: Todo;
